@@ -13,10 +13,6 @@ The game uses a webcam and face detection to turn a **blowing expression** into 
 
 <img src="https://github.com/user-attachments/assets/d008a887-79b4-417a-89f5-09c6ff64ddbd" align="right" width="130">
 
-### Inspiration
-This project was inspired by a sparrow I found on my balcony.  
-The idea of the game is that the little bird now gets **one last endless flight** :')
-
 
 ## Gameplay
 - Make a blowing face toward the webcam to **lift the bird**
